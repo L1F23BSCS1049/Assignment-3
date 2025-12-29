@@ -1,0 +1,95 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".addbook">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add a New Book"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:textColor="#00BCD4"
+                android:layout_marginTop="25dp"
+                android:layout_marginBottom="25dp"/>
+
+            <EditText
+                android:id="@+id/etBookTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Book Title"
+                android:textColor="#000000"
+                android:textColorHint="#B0BEC5"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/edit_text"
+                android:inputType="text"/>
+
+            <EditText
+                android:id="@+id/etBookAuthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Author"
+                android:textColor="#000000"
+                android:textColorHint="#B0BEC5"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/edit_text"
+                android:inputType="textPersonName"/>
+
+            <EditText
+                android:id="@+id/etBookISBN"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="ISBN Number"
+                android:textColor="#000000"
+                android:textColorHint="#B0BEC5"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/edit_text"
+                android:inputType="number"/>
+
+            <EditText
+                android:id="@+id/etPublishYear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Year Published"
+                android:textColor="#000000"
+                android:textColorHint="#B0BEC5"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/edit_text"
+                android:inputType="date"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddBook"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Book"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="10dp"
+                android:padding="14dp"
+                android:backgroundTint="#009688"
+                app:cornerRadius="14dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "747945044164",
+    "project_id": "user-panel-d60b8",
+    "storage_bucket": "user-panel-d60b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747945044164:android:39059a94b6c7d6faa20191",
+        "android_client_info": {
+          "package_name": "com.example.userpanel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLZkZ3xblRghXeMhI8v4G3GwZ-JiCRu_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
